@@ -5,10 +5,10 @@ build-backend = "hatchling.build"
 [project]
 name = "spotify-public-exporter"
 version = "0.1.0"
-description = "Export publicly accessible Spotify playlist metadata without user login"
+description = "Export public Spotify profile and playlist metadata without user login or OAuth"
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
@@ -34,6 +34,11 @@ dev = [
 spotify-public-exporter = "spotify_public_exporter.cli:app"
 spe = "spotify_public_exporter.cli:app"
 
+[project.urls]
+Homepage = "https://github.com/MacallanTheRoot/spotify-scrapper"
+Repository = "https://github.com/MacallanTheRoot/spotify-scrapper"
+Issues = "https://github.com/MacallanTheRoot/spotify-scrapper/issues"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/spotify_public_exporter"]
 
@@ -43,6 +48,7 @@ include = [
   "/tests",
   "/scripts",
   "/README.md",
+  "/LICENSE",
   "/pyproject.toml",
 ]
 

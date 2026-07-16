@@ -8,7 +8,7 @@ Export metadata from public Spotify profiles and playlists without signing in to
 
 [![Python 3.12–3.13](https://img.shields.io/badge/Python-3.12%E2%80%933.13-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Version 0.1.0](https://img.shields.io/badge/Version-0.1.0-0A7EA4)](pyproject.toml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![CLI: Typer](https://img.shields.io/badge/CLI-Typer%200.26.8-7B2CBF)](pyproject.toml)
 [![Browser: Playwright](https://img.shields.io/badge/Browser-Playwright%201.61.0-2EAD33?logo=playwright&logoColor=white)](pyproject.toml)
 [![Exports](https://img.shields.io/badge/Exports-JSON%20%7C%20CSV%20%7C%20SQLite-4C566A)](#output-formats)
@@ -136,7 +136,7 @@ After obtaining the project source from a trusted location, enter its directory 
 #### Kali / Debian / Ubuntu
 
 ```bash
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 
 python3 -m venv .venv
@@ -168,7 +168,7 @@ python -m pytest -q
 #### Windows PowerShell
 
 ```powershell
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 
 py -3.12 -m venv .venv
@@ -192,7 +192,7 @@ python -m pytest -q
 #### Windows Command Prompt
 
 ```bat
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 py -3.12 -m venv .venv
 .venv\Scripts\activate.bat
@@ -872,7 +872,7 @@ Contributions are welcome. Please keep changes within the project's public-only 
 
 ### 📄 License
 
-Package metadata in [`pyproject.toml`](pyproject.toml) declares the project under the MIT license.
+The project is distributed under the [MIT License](LICENSE); package metadata is declared in [`pyproject.toml`](pyproject.toml).
 
 Spotify Scrapper is independent and is not affiliated with or endorsed by Spotify. Spotify names and trademarks belong to their respective owners. Users are responsible for complying with applicable terms, laws, and policies. The tool is intended for public metadata export and research.
 
@@ -984,7 +984,7 @@ Proje kaynağını güvenilir bir konumdan edindikten sonra dizine girip yerel k
 #### Kali / Debian / Ubuntu
 
 ```bash
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 python3 -m venv .venv
 source .venv/bin/activate
@@ -1013,7 +1013,7 @@ python -m pytest -q
 #### Windows PowerShell
 
 ```powershell
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -1034,7 +1034,7 @@ python -m pytest -q
 #### Windows Command Prompt
 
 ```bat
-git clone https://github.com/macallantheroot/spotify-scrapper.git
+git clone https://github.com/MacallanTheRoot/spotify-scrapper.git
 cd spotify-scrapper
 py -3.12 -m venv .venv
 .venv\Scripts\activate.bat
@@ -1537,7 +1537,7 @@ GitHub Actions, Ubuntu/Windows ve Python 3.12/3.13 unit matrix tanımlar. Spotif
 
 ### 📄 Lisans
 
-[`pyproject.toml`](pyproject.toml) paket metadata'sı projeyi MIT lisansı ile tanımlar.
+Proje [MIT Lisansı](LICENSE) ile dağıtılır; paket metadata'sı [`pyproject.toml`](pyproject.toml) içinde tanımlanır.
 
 Spotify Scrapper bağımsız bir projedir; Spotify ile bağlantılı değildir ve Spotify tarafından onaylanmamıştır. Spotify adları ve markaları sahiplerine aittir. Kullanıcılar ilgili şart, yasa ve politikalara uymaktan sorumludur. Araç public metadata export ve araştırma amacıyla tasarlanmıştır.
 

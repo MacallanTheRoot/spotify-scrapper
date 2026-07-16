@@ -31,6 +31,7 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: |
           python -c "import spotify_public_exporter; print(spotify_public_exporter.__file__)"
+          spe --help
           spotify-public-exporter --help
           python -m spotify_public_exporter --help
       - name: Run unit and packaging tests
@@ -53,4 +54,3 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Run public unauthenticated proof of concept
         run: python scripts/poc.py --output "${{ runner.temp }}/spotify-poc"
-
