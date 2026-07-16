@@ -1,0 +1,56 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      run_live_spotify:
+        description: Run the optional unauthenticated live Spotify proof of concept
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  unit:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.12", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install editable package and development dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[dev]"
+      - name: Verify import and command entry points outside the repository
+        working-directory: ${{ runner.temp }}
+        run: |
+          python -c "import spotify_public_exporter; print(spotify_public_exporter.__file__)"
+          spotify-public-exporter --help
+          python -m spotify_public_exporter --help
+      - name: Run unit and packaging tests
+        run: python -m pytest -q
+      - name: Build wheel
+        run: python -m build --wheel
+
+  live-spotify:
+    if: github.event_name == 'workflow_dispatch' && inputs.run_live_spotify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install project and Playwright Chromium
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+          python -m playwright install --with-deps chromium
+      - name: Run public unauthenticated proof of concept
+        run: python scripts/poc.py --output "${{ runner.temp }}/spotify-poc"
+

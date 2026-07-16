@@ -1,0 +1,88 @@
+[
+  {
+    "addedAt": {"isoString": "2024-01-02T03:04:05Z"},
+    "addedBy": {"data": {"name": "Fixture User", "uri": "spotify:user:fixture-user", "username": "fixture-user"}},
+    "itemV2": {
+      "__typename": "TrackResponseWrapper",
+      "data": {
+        "__typename": "Track",
+        "uri": "spotify:track:AAAAAAAAAAAAAAAAAAAAAA",
+        "name": "Fixture Track",
+        "trackDuration": {"totalMilliseconds": 123456},
+        "contentRating": {"label": "NONE"},
+        "playability": {"playable": true, "reason": "PLAYABLE"},
+        "artists": {"items": [{"profile": {"name": "Fixture Artist"}}]},
+        "albumOfTrack": {"name": "Fixture Album", "uri": "spotify:album:BBBBBBBBBBBBBBBBBBBBBB"}
+      }
+    },
+    "itemV3": {
+      "data": {
+        "identityTrait": {
+          "contentHierarchyParent": {
+            "publishingMetadataTrait": {"firstPublishedAt": {"isoString": "2023-12-01", "precision": "DAY"}}
+          }
+        }
+      }
+    },
+    "uid": "occurrence-1"
+  },
+  {
+    "addedAt": {"isoString": null},
+    "addedBy": null,
+    "itemV2": {
+      "__typename": "TrackResponseWrapper",
+      "data": {
+        "__typename": "Track",
+        "uri": "spotify:track:AAAAAAAAAAAAAAAAAAAAAA",
+        "name": "Fixture Track",
+        "trackDuration": {"totalMilliseconds": 123456},
+        "contentRating": {"label": "EXPLICIT"},
+        "playability": {"playable": false, "reason": "COUNTRY_RESTRICTED"},
+        "artists": {"items": [{"profile": {"name": "Fixture Artist"}}]},
+        "albumOfTrack": {"name": "Fixture Album", "uri": "spotify:album:BBBBBBBBBBBBBBBBBBBBBB"}
+      }
+    },
+    "itemV3": {"data": {}},
+    "uid": "occurrence-2"
+  },
+  {
+    "addedAt": {"isoString": "2020-01-01T00:00:00Z"},
+    "itemV2": {"__typename": "TrackResponseWrapper", "data": {"__typename": "NotFound"}},
+    "itemV3": {"data": {"uri": "spotify:track:CCCCCCCCCCCCCCCCCCCCCC"}},
+    "uid": "occurrence-3"
+  },
+  {
+    "addedAt": {"isoString": "2024-02-01T00:00:00Z"},
+    "itemV2": {
+      "__typename": "EpisodeOrChapterResponseWrapper",
+      "data": {
+        "__typename": "Episode",
+        "uri": "spotify:episode:DDDDDDDDDDDDDDDDDDDDDD",
+        "name": "Fixture Episode",
+        "episodeDuration": {"totalMilliseconds": 3600000},
+        "contentRating": {"label": "EXPLICIT"},
+        "playability": {"playable": false, "reason": "PAYMENT_REQUIRED"},
+        "releaseDate": {"isoString": "2024-01-31T12:00:00Z", "precision": "MINUTE"},
+        "podcastV2": {"data": {"name": "Fixture Show", "uri": "spotify:show:EEEEEEEEEEEEEEEEEEEEEE", "publisher": {"name": "Fixture Publisher"}}}
+      }
+    },
+    "uid": "occurrence-4"
+  },
+  {
+    "addedAt": {"isoString": "2024-03-01T00:00:00Z"},
+    "itemV2": {
+      "__typename": "LocalTrackResponseWrapper",
+      "data": {
+        "__typename": "LocalTrack",
+        "uri": "spotify:local:Fixture+Artist:Fixture+Album:Fixture+Local:42",
+        "name": "Fixture Local",
+        "artistName": "Fixture Artist",
+        "albumName": "Fixture Album",
+        "localTrackDuration": {"totalMilliseconds": 42000}
+      }
+    },
+    "itemV3": {"__typename": "LocalTrackResponseWrapper"},
+    "uid": "occurrence-5"
+  }
+]
+

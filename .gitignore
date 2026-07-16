@@ -1,0 +1,73 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.wheel-verify/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Generated exports
+exports/
+.poc-output/
+profile-verification/
+profile-batch-verification/
+readable-verification/
+final-profile-test/
+final-export-test/
+verification-exports/
+
+# Generated report and smoke-test directories
+*-verification/
+*-test-export/
+*-smoke-test/
+.*-verification/
+.*-proof/
+.*-verification*.json
+.*-proof*.json
+.cli-live-smoke.json
+
+# Local databases and generated data
+*.sqlite
+*.sqlite3
+*.db
+!tests/fixtures/**/*.sqlite
+!tests/fixtures/**/*.sqlite3
+!tests/fixtures/**/*.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
